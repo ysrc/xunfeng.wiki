@@ -1,1 +1,1 @@
-Welcome to the xunfeng wiki!
+Welcome to the xunfeng wiki!!
