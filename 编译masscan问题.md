@@ -1,4 +1,4 @@
-编译masscan问题
+# 编译masscan问题  
 1.切换vs版本导致的编译错误
 修改 "C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include\stdio.h"
 vs2012就添加
