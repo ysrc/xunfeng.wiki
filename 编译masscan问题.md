@@ -2,8 +2,7 @@
 1.切换vs版本导致的编译错误
 修改 "C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include\stdio.h"
 vs2012就添加
-
-#elif defined(_MSC_VER) && (_MSC_VER == 1700)
+<pre>#elif defined(_MSC_VER) && (_MSC_VER == 1700)
 /*Visual Studio 2012*/
 # include <stdio.h>
 # include <string.h>
@@ -14,7 +13,7 @@ vs2012就添加
 #  define PRId64 "lld"
 #  define PRIx64 "llx"
 # endif
-
+</pre> 
 其他版本类似，添加vs对应的_MSC_VER包含的宏
 
 2.运行缺少dll  
